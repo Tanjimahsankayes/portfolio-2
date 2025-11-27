@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: open;
+}
+nav{
+    background-color: #fff8f3;
+    padding: 5%;
+    display: flex;
+}
+nav h1{
+    font-size: 45px;
+    margin-left: 90px;
+}
+h1 .y{
+    color: #fd6e0a;
+}
+.half{
+    align-items: center;
+    margin: 0 15px;
+    width: 50%;
+}
+nav a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    padding: 20px;
+    margin-left: 60px;
+}
+div .hireme{
+    font-size: 18px;
+    background-color:#fd6e0a;
+    border-radius: 10px;
+    color: white;
+    padding: 20px 35px 20px 35px;
+    margin-left: 90px;
+}
+
+
+.section1{
+    background-color: #fff8f3;
+    display: flex;
+    height: 500px;
+    width: 100%;
+    padding: 5%;
+}
+
+.section1 h2{
+    font-size: 30px;
+    margin-left: 90px;
+}
+.section1 h1{
+    font-size: 40px;
+    margin-left: 90px;
+}
+.section1 p{
+    margin-left: 90px;
+}
+.section1 div a{
+    text-decoration: none;
+    background-color: #fd6e0a;
+    border-radius: 10px;
+    color: white;
+    padding: 20px 30px 20px 30px;
+    margin-left: 90px;
+}
+.half img{
+    height: 630px;
+    width: 380px;
+    margin-left: 110px;
+    margin-top: -160px;
+}
+
+.about div{
+    background-color: #fff8f3;
+    height: 500px;
+    width: 90%;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+
+.about h1{
+    font-size: 30px;
+    text-align: center;
+    padding: 9% 8% 2%;
+}
+
+.about p{
+    text-align: center;
+    padding:0 15%;
+}
+table{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    margin: auto;
+}
+table th{
+    text-align: center;
+}
+table td{
+    text-align: center;
+    padding: 10px;
+}
+
+.information h1{
+    font-size: 30px;
+    text-align: center;
+    padding: 3%;
+}
+.information p{
+    padding:0 15%;
+}
+
+.information .maincontainer{
+    display: flex;
+    padding: 2%;
+}
+.skill{
+    padding: 5px;
+    margin: 2%;
+    background-color:whitesmoke;
+}
+.maincontainer h4{
+    padding: 20px;
+}
+.maincontainer p{
+    padding: 20px;
+}
+.maincontainer img{
+    padding: 20px 0 0 20px;
+}
+
+/* last section resume start here */
+
+.resume{
+    padding-left: 50px;
+}
+.resume_container{
+    display: flex;
+    margin: 2%;
+}
+
+.head_title{
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 40px;
+}
+.experience_title{
+    padding-top: 20px;
+    font-size: 25px;
+}
+.experience_sub_title{
+    padding-top: 25px;
+    padding-bottom: 15px;
+    font-size: 20px;
+    opacity: 50%;
+}
+.experience_description{
+    opacity: 50%;
+    padding-bottom: 25px;
+}
+.btn_primary{
+    background-color: #fd6e0a;
+    padding: 20px;
+    color: white;
+    border-radius: 6px;
+    font-size: 18px;
+}
+.contact{
+    display: flex;
+    background-color: #fff8f3;
+    padding-top: 20px;
+    margin-top: 80px;
+}
+
+
+.connect h1{
+    font-size: 35px;
+    text-align: center;
+    padding-top: 40px;
+}
+.connect p{
+    padding: 30px 0 0 150px;
+}
+.contact div .font{
+    padding-left: 150px;
+    font-size: 25px;
+}
+.connect .font i{
+    padding: 5px;
+    color: #fd6e0a;
+}
+.messege{
+    text-align: center;
+    justify-content: center;
+}
+.messege h1{
+    font-size: 30px;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.form input .input_text{
+    padding:30px;
+    border: none;
+    width: 60%;
+}
+.form input{
+    padding:30px;
+    border: none;
+    width: 60%;
+}
+.form textarea{
+    border: none;
+    width: 60%;
+    height: 75px;
+}
+
+.form input[type="text"],
+.form input[type="email"],
+.form textarea {
+    width: 60%;
+    padding: 25px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #555;
+}
